@@ -1,6 +1,4 @@
 [README.md](https://github.com/user-attachments/files/35677392/README.md)
-# pami-prenova-spletna-stran
-Šolski projekt – predlog prenove spletne strani podjetja Pami d.o.o. (HTML in CSS, brez JavaScripta)
 # PAMI – predlog prenove spletne strani
 
 Šolska projektna naloga: **Izdelava spletne strani s pomočjo umetne inteligence**.
